@@ -1,4 +1,4 @@
-package org.example;
+package org.example.contas;
 
 public class ContaBancaria {
     private final String numero;

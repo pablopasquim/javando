@@ -1,4 +1,4 @@
-package org.example;
+package org.example.contas;
 
 public record Agencia(String nome, String numero, Integer qtd_clientes, String endereco) {
     @Override
